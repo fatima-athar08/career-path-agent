@@ -61,4 +61,6 @@ Note: You'll still need a `.env` file with your Fireworks API key in the project
 ## Author
 
 Fatima Athar — Final-year BSIT student, University of Agriculture Faisalabad
+## Built for
+AMD Developer Hackathon: ACT II
 [GitHub](https://github.com/fatima-athar08) · [LinkedIn](https://linkedin.com/in/fatima-athar-94190037a)
