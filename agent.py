@@ -9,7 +9,7 @@ def ask_ai(prompt):
         "https://api.fireworks.ai/inference/v1/chat/completions",
         headers={"Authorization": f"Bearer {API_KEY}"},
         json={
-            "model": "accounts/fireworks/models/llama-v3p3-70b-instruct",
+            "model": "accounts/fireworks/models/gpt-oss-20b",
             "messages": [{"role": "user", "content": prompt}]
         }
     )
